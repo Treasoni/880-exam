@@ -303,8 +303,10 @@
       "realclaudian:Open Claudian": false
     }
   },
-  "active": "9f7d7ea400c72fad",
+  "active": "e21da1267699b606",
   "lastOpenFiles": [
+    "external-notes/考研数学/0-基础知识/assets/做题结论/file-20261203100319677.jpg",
+    "external-notes/考研数学/0-基础知识/assets/做题结论",
     "workspace/wrong-book/真题错题本.md",
     "workspace/preview/数二补分优先级.md",
     "workspace/workflow-runs/真题收录-2022数二填空16.workflow.md.OJ2itP",
@@ -338,7 +340,6 @@
     "scripts/__pycache__/progress.cpython-312.pyc",
     "scripts/__pycache__/zhenti_wrong_book.cpython-312.pyc",
     "scripts/__pycache__/wrong_book.cpython-312.pyc",
-    "scripts/__pycache__/merge_extraction.cpython-312.pyc",
     "workspace/workflow-runs/真题收录-2020数二选择3.workflow.md",
     "真题/【合集】1987-2023年考研数学二/images/e600691480b2e3759f3ec541f204a877867eabb381ada955e44fda8b228bc4ba.jpg",
     "真题/【合集】1987-2023年考研数学二/images/e568d8a7ef00f77922665b2bc40da7acb13b11d51d8782485a8965350d921233.jpg",
@@ -349,7 +350,6 @@
     "真题/【合集】1987-2023年考研数学二/images/cbc812f9dedf96ab5c3249ca0d13ba78699d0c37d740cf334bc6a9c62b24207d.jpg",
     "真题/【合集】1987-2023年考研数学二/images/c59e68ce8e8db675d2e5b3f587f679798d26be52ebae250ec7a289d4c1779ce3.jpg",
     "真题/【合集】1987-2023年考研数学二/images/c29678de3312c9aba50d2ec074c9e4903cd6c96995239bf2016da78d7f33d870.jpg",
-    "真题/【合集】1987-2023年考研数学二/full.md",
-    "真题/【合集】1987-2023年考研数学二纯真题版.pdf-c10a0735-b4d7-48dd-a586-72ff98a684f9/full.md"
+    "真题/【合集】1987-2023年考研数学二/full.md"
   ]
 }
